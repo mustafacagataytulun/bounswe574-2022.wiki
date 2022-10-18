@@ -3,7 +3,7 @@ Time 21:30 - 21:50
 Attendees: Suzan Üsküdarlı, Gülşah Merve Kapucu
 Location: Online, Zoom
 
-In todays meeting our hot topics were:
+In today's meeting our hot topics were:
 
 1. Creating User Scenarios in the first place to see if our development goals matches with the expectations of Suzan Hoca.
 2. Creating personas and detailed user scenarios.
