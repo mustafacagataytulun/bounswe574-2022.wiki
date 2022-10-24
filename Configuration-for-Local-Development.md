@@ -120,4 +120,4 @@ At this point, the application should be ready to go. Use this command on the te
 python3 manage.py runserver
 ```
 
-After that, you can open up a browser and navigate to http://localhost:8000/ URL. You should see the main page of Django. Now, you can register yourself to the application and use the application however you want.
+After that, you can open up a browser and navigate to http://localhost:8000/ URL. You should see the main page of ColearnApp. Now, you can register yourself to the application and use the application however you want.
