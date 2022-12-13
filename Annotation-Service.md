@@ -10,7 +10,7 @@ Here is an example code to create an annotation by using Python `requests` libra
 ```python
 import requests
 
-url = "https://annotations.mustafatulun.com/examplecontainer1/"
+url = "https://annotations.mustafatulun.com/annotations/"
 
 payload = "{\n    \"@context\": \"http://www.w3.org/ns/anno.jsonld\",\n    \"type\": \"Annotation\",\n    \"body\": {\n        \"type\": \"TextualBody\",\n        \"value\": \"I like this page!\"\n    },\n    \"target\": {\n        \"source\": \"http://example.org/page12\",\n        \"selector\": {\n            \"type\": \"TextQuoteSelector\",\n            \"exact\": \"anotation\",\n            \"prefix\": \"this is an \",\n            \"suffix\": \" that has some\"\n        }\n    }\n}"
 headers = {
@@ -24,7 +24,7 @@ print(response.text)
 
 There are two important points here besides the payload body:
 
-1. In the example code, the URL contains the part `examplecontainer1`. This is the container name or ID which can be used to store different annotations in different containers. For example, it can be used for differentiating annotations from different websites or from different pages on the same website. This value is up to the annotation client. Annotation containers are automatically created on the first annotation creation request, so annotation client does not need to do any special operation to create annotation containers.
+1. In the example code, the URL contains the part `annotations`. This is the container name or ID which can be used to store different annotations in different containers. For example, it can be used for differentiating annotations from different websites or from different pages on the same website. This value is up to the annotation client. Annotation containers are automatically created on the first annotation creation request, so annotation client does not need to do any special operation to create annotation containers.
 
 2. `Content-Type` of the request must be `application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"` as in the example code. This is a requirement of the Web Annotation Protocol.
 
@@ -48,7 +48,7 @@ Here is an example result:
         }
     },
     "created": "2022-12-06T10:07:46.437524",
-    "id": "https://annotation.mustafatulun.com/container1/638f1472572aa392452b958c"
+    "id": "https://annotation.mustafatulun.com/annotations/638f1472572aa392452b958c"
 }
 ```
 
@@ -61,7 +61,7 @@ Here is an example code to get the details of the annotation container by using 
 ```python
 import requests
 
-url = "https://annotations.mustafatulun.com/examplecontainer1/"
+url = "https://annotations.mustafatulun.com/annotations/"
 
 payload={}
 headers = {
@@ -87,14 +87,14 @@ An example response is like this:
         "http://www.w3.org/ns/anno.jsonld",
         "http://www.w3.org/ns/ldp.jsonld"
     ],
-    "id": "https://annotation.mustafatulun.com/container1/",
+    "id": "https://annotation.mustafatulun.com/annotations/",
     "type": [
         "BasicContainer",
         "AnnotationCollection"
     ],
     "total": 5,
     "first": {
-        "id": "https://annotation.mustafatulun.com/container1/?page=0",
+        "id": "https://annotation.mustafatulun.com/annotations/?page=0",
         "type": "AnnotationPage",
         "items": [
             {
@@ -113,7 +113,7 @@ An example response is like this:
                     }
                 },
                 "created": "2022-12-05T20:05:42.595156",
-                "id": "https://annotation.mustafatulun.com/container1/638e4f16c2c9a42d1daa8b68"
+                "id": "https://annotation.mustafatulun.com/annotations/638e4f16c2c9a42d1daa8b68"
             },
             {
                 "type": "Annotation",
@@ -131,7 +131,7 @@ An example response is like this:
                     }
                 },
                 "created": "2022-12-05T20:05:56.084574",
-                "id": "https://annotation.mustafatulun.com/container1/638e4f245ca5187e32bce520"
+                "id": "https://annotation.mustafatulun.com/annotations/638e4f245ca5187e32bce520"
             },
             {
                 "type": "Annotation",
@@ -149,7 +149,7 @@ An example response is like this:
                     }
                 },
                 "created": "2022-12-05T20:05:59.826034",
-                "id": "https://annotation.mustafatulun.com/container1/638e4f275ca5187e32bce522"
+                "id": "https://annotation.mustafatulun.com/annotations/638e4f275ca5187e32bce522"
             },
             {
                 "type": "Annotation",
@@ -167,7 +167,7 @@ An example response is like this:
                     }
                 },
                 "created": "2022-12-05T20:06:03.965419",
-                "id": "https://annotation.mustafatulun.com/container1/638e4f2b5ca5187e32bce524"
+                "id": "https://annotation.mustafatulun.com/annotations/638e4f2b5ca5187e32bce524"
             },
             {
                 "type": "Annotation",
@@ -185,11 +185,11 @@ An example response is like this:
                     }
                 },
                 "created": "2022-12-06T10:07:46.437524",
-                "id": "https://annotation.mustafatulun.com/container1/638f1472572aa392452b958c"
+                "id": "https://annotation.mustafatulun.com/annotations/638f1472572aa392452b958c"
             }
         ]
     },
-    "last": "https://annotation.mustafatulun.com/container1/?page=0"
+    "last": "https://annotation.mustafatulun.com/annotations/?page=0"
 }
 ```
 
@@ -199,7 +199,7 @@ Here is an example code to get the annotation collection by using Python `reques
 ```python
 import requests
 
-url = "https://annotations.mustafatulun.com/container1/?page=0"
+url = "https://annotations.mustafatulun.com/annotations/?page=0"
 
 payload={}
 headers = {
@@ -218,10 +218,10 @@ An example response is like this:
 ```json
 {
     "@context": "http://www.w3.org/ns/anno.jsonld",
-    "id": "https://annotation.mustafatulun.com/container1/?page=0",
+    "id": "https://annotation.mustafatulun.com/annotations/?page=0",
     "type": "AnnotationPage",
     "partOf": {
-        "id": "https://annotation.mustafatulun.com/container1/",
+        "id": "https://annotation.mustafatulun.com/annotations/",
         "total": 5
     },
     "startIndex": 0,
@@ -242,7 +242,7 @@ An example response is like this:
                 }
             },
             "created": "2022-12-05T20:05:42.595156",
-            "id": "https://annotation.mustafatulun.com/container1/638e4f16c2c9a42d1daa8b68"
+            "id": "https://annotation.mustafatulun.com/annotations/638e4f16c2c9a42d1daa8b68"
         },
         {
             "type": "Annotation",
@@ -260,7 +260,7 @@ An example response is like this:
                 }
             },
             "created": "2022-12-05T20:05:56.084574",
-            "id": "https://annotation.mustafatulun.com/container1/638e4f245ca5187e32bce520"
+            "id": "https://annotation.mustafatulun.com/annotations/638e4f245ca5187e32bce520"
         },
         {
             "type": "Annotation",
@@ -278,7 +278,7 @@ An example response is like this:
                 }
             },
             "created": "2022-12-05T20:05:59.826034",
-            "id": "https://annotation.mustafatulun.com/container1/638e4f275ca5187e32bce522"
+            "id": "https://annotation.mustafatulun.com/annotations/638e4f275ca5187e32bce522"
         },
         {
             "type": "Annotation",
@@ -296,7 +296,7 @@ An example response is like this:
                 }
             },
             "created": "2022-12-05T20:06:03.965419",
-            "id": "https://annotation.mustafatulun.com/container1/638e4f2b5ca5187e32bce524"
+            "id": "https://annotation.mustafatulun.com/annotations/638e4f2b5ca5187e32bce524"
         },
         {
             "type": "Annotation",
@@ -314,8 +314,27 @@ An example response is like this:
                 }
             },
             "created": "2022-12-06T10:07:46.437524",
-            "id": "https://annotation.mustafatulun.com/container1/638f1472572aa392452b958c"
+            "id": "https://annotation.mustafatulun.com/annotations/638f1472572aa392452b958c"
         }
     ]
 }
+```
+
+The service supports filtering annotations by `target` and `creator`. They can be given via query string parameters. Here is an example of this:
+
+```python
+import requests
+
+url = "https://annotations.mustafatulun.com/annotations/?page=0&target=http%3A%2F%2Fexample.org%2Fpage52&creator=https%3A%2F%2Fexample.org%2Fusers%2F4"
+
+payload={}
+headers = {
+  'Content-Type': 'application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"'
+}
+
+response = requests.request("GET", url, headers=headers, data=payload)
+
+print(response.text)
+
+`target` and `creator` parameters are both optional. Therefore, the client could call the service with only target, only creator, both target and creator, or none of them.
 ```
