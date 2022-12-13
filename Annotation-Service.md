@@ -335,6 +335,6 @@ headers = {
 response = requests.request("GET", url, headers=headers, data=payload)
 
 print(response.text)
+```
 
 `target` and `creator` parameters are both optional. Therefore, the client could call the service with only target, only creator, both target and creator, or none of them.
-```
