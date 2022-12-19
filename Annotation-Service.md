@@ -338,3 +338,28 @@ print(response.text)
 ```
 
 `target` and `creator` parameters are both optional. Therefore, the client could call the service with only target, only creator, both target and creator, or none of them.
+
+## Deleting Annotations
+
+The service supports deletion of annotations. The client should send an HTTP `DELETE` request to the URL of the annotation itself (i.e. the ID of the annotation). Here is an example code to delete an annotation by using Python `requests` library.
+
+```python
+import requests
+
+url = "https://annotations.mustafatulun.com/annotations/638dd19ec6f3af4aa8124360"
+
+payload={}
+headers = {}
+
+response = requests.request("DELETE", url, headers=headers, data=payload)
+
+print(response.text)
+```
+
+The service returns an HTTP `204 No Content` result for successful deletion operations. If the annotation does not exist on the annotation service, the result will be an HTTP `404 Not Found` result with an informational message in its body:
+
+```json
+{
+    "message": "The annotation does not exist."
+}
+```
