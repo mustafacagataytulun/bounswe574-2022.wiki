@@ -1,5 +1,7 @@
 # Annotation Feature Usage
 
+## Create an annotation
+
 ### 1) After selecting a portion of the article, a green addition button will appear on the right side of the cursor.
 
 <img width="1328" alt="Screenshot 2023-01-03 at 19 52 20" src="https://user-images.githubusercontent.com/13809967/210403477-9dd1ec26-fd7b-4997-a5e1-bb6758dd4202.png">
@@ -12,7 +14,19 @@
 
 <img width="1328" alt="Screenshot 2023-01-03 at 19 53 15" src="https://user-images.githubusercontent.com/13809967/210404069-faedd1c5-288d-470b-87a2-183a270c5a96.png">
 
-### 4) Annotations of other colearners can be seen in an article. Also, colearners can delete annotations by clicking little trash icon at the right side of an annotation.
+## See annotations of other colearners
+
+### 4) Annotations of other colearners can be seen in an article with red highlights.
 
 <img width="1328" alt="Screenshot 2023-01-03 at 19 53 38" src="https://user-images.githubusercontent.com/13809967/210404742-54fe5c20-0a21-41d0-989b-6bbec897017e.png">
+
+## Delete an annotation
+
+### 5) Also, colearners can delete annotations by clicking little trash icon at the right side of an annotation.
+
+<img width="1328" alt="Screenshot 2023-01-03 at 20 16 14" src="https://user-images.githubusercontent.com/13809967/210407821-16e10304-2aac-4a11-aefa-160c4d6dc99b.png">
+
+<img width="1328" alt="Screenshot 2023-01-03 at 20 16 49" src="https://user-images.githubusercontent.com/13809967/210407835-ccd34939-5e89-4ae4-b3f1-41edec5e9997.png">
+
+
 
